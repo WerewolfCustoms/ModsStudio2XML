@@ -49,7 +49,7 @@
   </BuildActions>
   <MS2LibraryVersion>
     <Major>2026</Major>
-    <Minor>1</Minor>
+    <Minor>2</Minor>
   </MS2LibraryVersion>
   <TemplateBaseFolder>\Data\ModProjects\ETS2\Templates\TruckEngine\</TemplateBaseFolder>
   <TemplateDescription>Create a truck engine mod</TemplateDescription>
@@ -361,6 +361,7 @@ When set to any negative value, it is calculated as (volume × 20).</QuickHelp>
       <Text>Secondary torque curve</Text>
       <QuickHelp>This defines the secondary torque output of a multi-torque engine at various engine speeds, relative to the maximum torque defined in secondary_torque. 
       If unset, torque_curve is used instead. The syntax is the same as torque_curve. (Added in 1.30)</QuickHelp>
+      <internalName>secondary_torque_curve</internalName>
       <AllowEditing>false</AllowEditing>
       <DisplayMode>Auto</DisplayMode>
       <Value>
@@ -490,12 +491,19 @@ When set to any negative value, it is calculated as (volume × 20).</QuickHelp>
       <Name>EngineRpmColdStart</Name>
       <QuickHelp>Cold idle RPM (~20°C). Set to -1 for default (uses idle RPM). Must be ≥ idle RPM. Added in ETS2 1.61.</QuickHelp>
       <Text>Cold Start RPM</Text>
-      <Validators>
-        <Validator xsi:type="NumberRangeValidator">
-          <MaxValue>850</MaxValue>
-          <MinValue>-1</MinValue>
-        </Validator>
-      </Validators>
+      <Validator xsi:type="AnyOfValidator">
+        <FailureMessage>Use -1 for default, or enter a value from idle RPM through 850.</FailureMessage>
+        <Validators>
+          <Validator xsi:type="NumberRangeValidator">
+            <MinValue>-1</MinValue>
+            <MaxValue>-1</MaxValue>
+          </Validator>
+          <Validator xsi:type="NumberRangeValidator">
+            <MinValueSource>[IdleRpm]</MinValueSource>
+            <MaxValue>850</MaxValue>
+          </Validator>
+        </Validators>
+      </Validator>
       <Value>-1</Value>
     </Variable>
     <Variable xsi:type="FloatVariable">

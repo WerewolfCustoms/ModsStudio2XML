@@ -68,7 +68,7 @@
   </BuildActions>
   <MS2LibraryVersion>
     <Major>2026</Major>
-    <Minor>1</Minor>
+    <Minor>2</Minor>
   </MS2LibraryVersion>
   <TemplateBaseFolder>\Data\ModProjects\ETS2\Templates\Transmission\</TemplateBaseFolder>
   <TemplateDescription>Create a truck transmission mod</TemplateDescription>
@@ -88,7 +88,7 @@
         </Validator>
       </Validators>
       <XmlSource>All</XmlSource>
-      <Game>ETS2</Game>
+      <Game>ATS</Game>
       <VehicleType>AllTrucks</VehicleType>
       <DateUpdated xsi:nil="true" />
     </Variable>
