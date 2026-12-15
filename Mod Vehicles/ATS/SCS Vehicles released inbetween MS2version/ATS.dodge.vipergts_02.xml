@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-16"?>
+<Variable xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xsi:type="ScsVehicleVariable">
+  <ChildVariables />
+  <IsEnabled>true</IsEnabled>
+  <AccessoryItems>
+    <ListItem>
+      <Group>Front Bumper</Group>
+      <Text>front bumper acr painted</Text>
+      <Value>f_bumper.acr_pnt</Value>
+    </ListItem>
+    <ListItem>
+      <Group>Front Bumper</Group>
+      <Text>front bumper standard painted</Text>
+      <Value>f_bumper.std_pnt</Value>
+    </ListItem>
+    <ListItem>
+      <Group>Front Logo</Group>
+      <Text>front logo viper flat painted</Text>
+      <Value>f_logo.vip_flt_pnt</Value>
+    </ListItem>
+    <ListItem>
+      <Group>Front Logo</Group>
+      <Text>front logo viper painted</Text>
+      <Value>f_logo.vip_pnt</Value>
+    </ListItem>
+    <ListItem>
+      <Group>Hood</Group>
+      <Text>hood standard painted</Text>
+      <Value>hood.std_pnt</Value>
+    </ListItem>
+    <ListItem>
+      <Group>Hood</Group>
+      <Text>hood venom painted</Text>
+      <Value>hood.vnm_pnt</Value>
+    </ListItem>
+    <ListItem>
+      <Group>Mirrors</Group>
+      <Text>mirrors standard painted</Text>
+      <Value>mirror.std_pnt</Value>
+    </ListItem>
+    <ListItem>
+      <Group>Rear Badge</Group>
+      <Text>rear badge dodge viper gts painted</Text>
+      <Value>r_badge.gts_pnt</Value>
+    </ListItem>
+    <ListItem>
+      <Group>Rear Bumper</Group>
+      <Text>rear bumper standard painted</Text>
+      <Value>r_bumper.std_pnt</Value>
+    </ListItem>
+    <ListItem>
+      <Group>Rear Spoiler</Group>
+      <Text>rear spoiler gen5 painted</Text>
+      <Value>r_spoiler.gen5_pnt</Value>
+    </ListItem>
+    <ListItem>
+      <Group>Rear Spoiler</Group>
+      <Text>rear spoiler manta painted</Text>
+      <Value>r_spoiler.mta_pnt</Value>
+    </ListItem>
+    <ListItem>
+      <Group>Rear Spoiler</Group>
+      <Text>rear spoiler racing painted</Text>
+      <Value>r_spoiler.rcg_pnt</Value>
+    </ListItem>
+    <ListItem>
+      <Group>Sideskirts</Group>
+      <Text>sideskirt gen1 rt10 painted</Text>
+      <Value>sideskirt.exh_pnt</Value>
+    </ListItem>
+    <ListItem>
+      <Group>Sideskirts</Group>
+      <Text>sideskirt standard painted</Text>
+      <Value>sideskirt.std_pnt</Value>
+    </ListItem>
+    <ListItem>
+      <Group>Side Badge</Group>
+      <Text>side badge viper acr black painted</Text>
+      <Value>s_badge.acr_pnt_bk</Value>
+    </ListItem>
+    <ListItem>
+      <Group>Side Badge</Group>
+      <Text>side badge viper acr white painted</Text>
+      <Value>s_badge.acr_pnt_wh</Value>
+    </ListItem>
+    <ListItem>
+      <Group>Side Badge</Group>
+      <Text>side badge viper gts painted</Text>
+      <Value>s_badge.gts_pnt</Value>
+    </ListItem>
+  </AccessoryItems>
+  <Game>ATS</Game>
+  <InternalName>dodge.vipergts_02</InternalName>
+  <SoundItems />
+  <VehicleAuthor>SCS Software</VehicleAuthor>
+  <VehicleName>Dodge|2002 Viper GTS</VehicleName>
+  <VehicleType>Cars</VehicleType>
+  <VehicleVariants>
+    <Variant>
+      <InternalName>coupe.dodge.vipergts_02.cabin</InternalName>
+      <Name>Coupe</Name>
+    </Variant>
+    <Variant>
+      <InternalName>coupe_acr.dodge.vipergts_02.cabin</InternalName>
+      <Name>ACR Coupe</Name>
+    </Variant>
+  </VehicleVariants>
+  <XmlDefinitionAuthor>m1keY</XmlDefinitionAuthor>
+  <DateUpdated>2026-12-15T00:00:00</DateUpdated>
+</Variable>

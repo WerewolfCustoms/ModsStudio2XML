@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-16"?>
+<Variable xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xsi:type="ScsVehicleVariable">
+  <ChildVariables />
+  <IsEnabled>true</IsEnabled>
+  <AccessoryItems>
+    <ListItem>
+      <Group>Front Splitter</Group>
+      <Text>front splitter subtle painted</Text>
+      <Value>f_splitter.sbt_pnt</Value>
+    </ListItem>
+    <ListItem>
+      <Group>Front Splitter</Group>
+      <Text>front splitter wide painted</Text>
+      <Value>f_splitter.wde_pnt</Value>
+    </ListItem>
+    <ListItem>
+      <Group>Hood</Group>
+      <Text>hood dual pins painted</Text>
+      <Value>hood.dua_pin_pnt</Value>
+    </ListItem>
+    <ListItem>
+      <Group>Hood</Group>
+      <Text>hood scoop pins painted</Text>
+      <Value>hood.scp_pin_pnt</Value>
+    </ListItem>
+    <ListItem>
+      <Group>Hood</Group>
+      <Text>hood standard painted</Text>
+      <Value>hood.std_pnt</Value>
+    </ListItem>
+    <ListItem>
+      <Group>Hood</Group>
+      <Text>hood vent pins painted</Text>
+      <Value>hood.vnt_pin_pnt</Value>
+    </ListItem>
+    <ListItem>
+      <Group>Hood</Group>
+      <Text>hood wide painted</Text>
+      <Value>hood.wde_pnt</Value>
+    </ListItem>
+    <ListItem>
+      <Group>Mirrors</Group>
+      <Text>mirrors bullet painted</Text>
+      <Value>mirror.blt_pnt</Value>
+    </ListItem>
+    <ListItem>
+      <Group>Rear Bumper</Group>
+      <Text>rear bumper fitment painted</Text>
+      <Value>r_bumper.fit_pnt</Value>
+    </ListItem>
+    <ListItem>
+      <Group>Rear Spoiler</Group>
+      <Text>rear spoiler ducktail painted</Text>
+      <Value>r_spoiler.dtl_pnt</Value>
+    </ListItem>
+    <ListItem>
+      <Group>Rear Spoiler</Group>
+      <Text>rear spoiler wing painted</Text>
+      <Value>r_spoiler.wng_pnt</Value>
+    </ListItem>
+  </AccessoryItems>
+  <Game>ATS</Game>
+  <InternalName>dodge.charger_70</InternalName>
+  <SoundItems />
+  <VehicleAuthor>SCS Software</VehicleAuthor>
+  <VehicleName>Dodge|1970 Charger</VehicleName>
+  <VehicleType>Cars</VehicleType>
+  <VehicleVariants>
+    <Variant>
+      <InternalName>coupe.dodge.charger_70.cabin</InternalName>
+      <Name>Coupe</Name>
+    </Variant>
+    <Variant>
+      <InternalName>coupe_se.dodge.charger_70.cabin</InternalName>
+      <Name>Coupe SE</Name>
+    </Variant>
+  </VehicleVariants>
+  <XmlDefinitionAuthor>m1keY</XmlDefinitionAuthor>
+  <DateUpdated>2026-12-15T00:00:00</DateUpdated>
+</Variable>
